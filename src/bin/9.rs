@@ -1,6 +1,6 @@
 fn main() {
     match std::env::var("PLAN9") {
-        Ok(val) => (),
+        Ok(_val) => (),
         Err(_) => unsafe {
             std::env::set_var("PLAN9", "/usr/local/plan9");
         },
