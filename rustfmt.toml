@@ -1,0 +1,5 @@
+newline_style = "Unix"
+max_width = 100
+hex_literal_case = "Lower"
+format_macro_matchers = true
+imports_granularity = "Module"

@@ -1,0 +1,3 @@
+- [ ] git hook & github actions for cargo formatting and clippy
+- [ ] finish 9 command
+- [ ] write testcase for 9
