@@ -8,6 +8,8 @@
 
 ## DOING
 
+`u` `lc` `web`
 
+## DO NOT WANT TO IMPLEMENT
 
-## READY TO DO
+`9.rc` `u.rc`
