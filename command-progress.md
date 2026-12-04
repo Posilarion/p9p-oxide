@@ -4,12 +4,13 @@
 
 ## FINISHED LOGIC, WITHOUT TESTCASE
 
-`9` `9ar`
+`9` `9ar` `bundle`
 
 ## DOING
 
-`u` `lc` `web`
+`slay` `u` `lc` `web`
 
 ## DO NOT WANT TO IMPLEMENT
 
-`9.rc` `u.rc`
+Duplicate rc commands: `9.rc` `u.rc`
+Commands mainly for non-linux distros: `osxvers`

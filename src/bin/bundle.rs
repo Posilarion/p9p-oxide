@@ -5,7 +5,7 @@ fn main() {
 
     let files: Vec<String> = std::env::args().skip(1).collect();
     for file in files {
-        println!("{file}");
+        println!("echo {file}");
         println!("sed 's/.//' >{file} <<'//GO.SYSIN DD {file}'");
 
         let _status = Command::new("sed")
