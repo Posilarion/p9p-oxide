@@ -1,3 +1,4 @@
+use std::os::unix::process::CommandExt;
 use std::process::{self, Command};
 
 fn main() {
@@ -32,14 +33,8 @@ fn main() {
     let command: Vec<String> = std::env::args().skip(1).collect();
 
     if let Some((program, args)) = command.split_first() {
-        match Command::new(program).args(args).status() {
-            Ok(status) => {
-                process::exit(status.code().unwrap_or(1));
-            }
-            Err(err) => {
-                eprintln!("failed to run {program} {err}");
-                process::exit(1);
-            }
-        }
+        let err = Command::new(program).args(args).exec();
+        eprintln!("failed to run {program} {err}");
+        process::exit(1);
     }
 }
