@@ -4,11 +4,11 @@
 
 ## FINISHED LOGIC, WITHOUT TESTCASE
 
-`9` `9ar` `bundle` `slay` `label`
+`9` `9ar` `bundle` `slay` `label` `u`
 
 ## DOING
 
-`u` `lc` `web`
+`lc` `web`
 
 ## DO NOT WANT TO IMPLEMENT
 
