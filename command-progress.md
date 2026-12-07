@@ -4,7 +4,7 @@
 
 ## FINISHED LOGIC, WITHOUT TESTCASE
 
-`9` `9ar` `bundle` `slay`
+`9` `9ar` `bundle` `slay` `label`
 
 ## DOING
 
