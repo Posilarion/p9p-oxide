@@ -10,7 +10,6 @@ fn main() {
 
     if let Some(code) = status.code() {
         process::exit(code);
-    } else {
-        process::exit(1);
     }
+    process::exit(1);
 }
