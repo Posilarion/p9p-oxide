@@ -4,7 +4,8 @@
 
 ## FINISHED LOGIC, WITHOUT TESTCASE
 
-`9` `9ar` `bundle` `slay` `label` `u` `awd` `nobs` `unicode`
+`9` `9ar` `bundle` `slay` `label` `u` `awd` `nobs` `unicode` \
+`echo` 
 
 ## DOING
 
