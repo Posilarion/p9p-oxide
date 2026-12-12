@@ -5,7 +5,7 @@
 ## FINISHED LOGIC, WITHOUT TESTCASE
 
 `9` `9ar` `bundle` `slay` `label` `u` `awd` `nobs` `unicode` \
-`echo` `mkdir` `cat` `primes` 
+`echo` `mkdir` `cat` `primes` `sleep`
 
 ## DOING
 
