@@ -1,6 +1,7 @@
-use std::{env, process};
-
-use time::OffsetDateTime;
+use std::{
+    env, process,
+    time::{SystemTime, UNIX_EPOCH},
+};
 
 fn usage() -> ! {
     eprintln!("usage: date [-un] [seconds]");
@@ -28,7 +29,11 @@ fn main() {
         }
     }
 
-    let now = OffsetDateTime::now_utc().unix_timestamp();
+    let now = SystemTime::now()
+        .duration_since(UNIX_EPOCH)
+        .unwrap_or_default()
+        .as_secs()
+        .cast_signed();
     let timestamp = seconds.unwrap_or(now);
 
     if numeric {
