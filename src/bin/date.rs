@@ -1,7 +1,5 @@
-use std::{
-    env, process,
-    time::{SystemTime, UNIX_EPOCH},
-};
+use std::time::{SystemTime, UNIX_EPOCH};
+use std::{env, process};
 
 fn usage() -> ! {
     eprintln!("usage: date [-un] [seconds]");

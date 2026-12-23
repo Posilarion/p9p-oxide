@@ -1,0 +1,11 @@
+[package]
+name = "p9p-oxide-rc"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "rc"
+path = "src/main.rs"
+
+[lints]
+workspace = true

@@ -1,0 +1,11 @@
+[package]
+name = "p9p-oxide-acme"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "acme"
+path = "src/main.rs"
+
+[lints]
+workspace = true
